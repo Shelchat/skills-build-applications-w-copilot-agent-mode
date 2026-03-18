@@ -1,0 +1,15 @@
+{
+  "brandGuideUrl": "https://ourbrandsite.com",
+  "iconCssCdnUrl": "https://cdn.example.com/icons/v1/icons.css",
+  "appTypes": {
+    "Nexus": {
+      "logoUrl": "https://cdn.example.com/logos/nexus.svg"
+    },
+    "EZ": {
+      "logoUrl": "https://cdn.example.com/logos/ez.svg"
+    },
+    "AmtOne": {
+      "logoUrl": "https://cdn.example.com/logos/amtone.svg"
+    }
+  }
+}
